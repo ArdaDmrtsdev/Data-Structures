@@ -13,14 +13,12 @@ int main()
     B[2] = new int[4];
 
     int **C;     //Pointer gösteren bir pointerdır heapteki pointerı gösterir.
-    C = new int*[3];  //we are created array have  three member inside the heap memory.
+    C = new int*[3];  //we are created array have three member inside the heap memory.
 
     C[0] = new int[4];
     C[1] = new int[4];
     C[2] = new int[4];
 
-
-    cout<<A[1][1]<<endl<<"AAAA";
 
     for (int i = 0; i < 3; i++)
     {

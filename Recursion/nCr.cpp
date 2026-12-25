@@ -25,7 +25,7 @@ int nCr(int n, int r)
 //Recursion Version
 int nCr2(int  n, int r){
 
-     if(n==r || r==0  )
+     if(n==r || r==0 )
      return 1;
 
      return nCr2(n-1,r-1)+nCr2(n-1,r);

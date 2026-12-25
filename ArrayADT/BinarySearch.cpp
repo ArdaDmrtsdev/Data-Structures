@@ -54,12 +54,10 @@ int RecBinSearch(struct Array arr, int key, int l, int h)
         }
         else
         {
-
             l = mind + 1;
             return RecBinSearch(arr, key, l, h);
         }
     }
-
     return -1;
 }
 
