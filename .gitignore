@@ -1,0 +1,16 @@
+# Uzantısız dosyalar (clang++/g++ çıktıları). Bu bölüm en üstte kalmalı.
+*
+!*/
+!*.*
+
+# Diğer derleme çıktıları
+*.o
+*.out
+*.exe
+*.dSYM/
+
+# macOS
+.DS_Store
+
+# VS Code geçici dosyası
+tempCodeRunnerFile*
